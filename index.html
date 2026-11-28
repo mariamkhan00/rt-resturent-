@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal Taj Karachi | Desi BBQ, Karahi, Biryani & Nihari</title>
+<meta name="description" content="Royal Taj Karachi serves charcoal BBQ, karahi, biryani, nihari and fresh naan. Order on WhatsApp or book a table.">
+<meta property="og:title" content="Royal Taj Karachi - Daawat Ka Asli Andaaz">
+<meta property="og:description" content="Charcoal BBQ, karahi, biryani and nihari. Order on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rt.com.pk">
+<meta property="og:image" content="https://rt.com.pk/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Manrope:wght@400;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141210;--ember:#E85D26;--gold:#D4A03C;--teal:#0E8A7B;--cream:#F7F0E3;--card:#1d1a17;--line:rgba(212,160,60,.25);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--cream);font-family:Manrope,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;font-weight:800}
+.ur{font-family:"Noto Nastaliq Urdu",serif;direction:rtl}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+section{position:relative;padding:clamp(4rem,10vw,8rem) clamp(1.2rem,5vw,4rem)}
+h2{font-size:clamp(2.2rem,6vw,4.5rem);margin-bottom:1.5rem}
+.btn{display:inline-block;padding:.9rem 1.8rem;border-radius:99px;font-weight:600;border:1px solid var(--gold);position:relative;overflow:hidden;cursor:pointer;background:none;color:var(--cream);font:600 1rem Manrope}
+.btn.gold{background:var(--gold);color:#141210}
+.btn.gold::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.5s infinite}
+@keyframes shine{to{left:140%}}
+.btn.ember{background:var(--ember);border-color:var(--ember);animation:glow 2s infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(232,93,38,.6)}50%{box-shadow:0 0 28px 8px rgba(232,93,38,.45)}}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--ember);transform:scaleX(0);transform-origin:0;z-index:120}
+/* preloader */
+#pre{position:fixed;inset:0;z-index:200;background:var(--bg);display:grid;place-items:center}
+#pre .door{position:absolute;top:0;bottom:0;width:50%;background:radial-gradient(circle at 100% 50%,#2a1f17,#0d0b0a);border:1px solid var(--line)}
+#pre .l{left:0;border-radius:0 50vh 50vh 0/0 40% 40% 0}#pre .r{right:0}
+#pre svg{position:relative;width:min(46vw,240px);z-index:2}
+#pre text{font:800 110px Fraunces,serif;fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:600;stroke-dashoffset:600}
+.smoke{position:absolute;bottom:20%;width:90px;height:90px;border-radius:50%;background:radial-gradient(rgba(247,240,227,.25),transparent 70%);filter:blur(10px);opacity:0;z-index:1}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1rem clamp(1.2rem,5vw,4rem);transition:background .4s,backdrop-filter .4s}
+nav.s{background:rgba(20,18,16,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{font:800 1.5rem Fraunces,serif;color:var(--gold)}
+nav ul{display:flex;gap:2rem;list-style:none}
+nav li a{position:relative;padding:.2rem 0}
+nav li a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .4s}
+nav li a:hover::after{transform:scaleX(1);transform-origin:left}
+@media(max-width:800px){nav ul{display:none}}
+/* hero */
+#hero{min-height:100svh;display:grid;align-content:center;overflow:hidden;padding-top:7rem}
+.bg{position:absolute;inset:-6%;background:
+ radial-gradient(ellipse at 70% 80%,rgba(232,93,38,.55),transparent 55%),
+ radial-gradient(ellipse at 20% 30%,rgba(14,138,123,.25),transparent 50%),
+ url('') center/cover,#1a1410;animation:ken 22s ease-in-out infinite alternate}
+@keyframes ken{to{transform:scale(1.12) translate(-1.5%,-1%)}}
+#hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,16,.55),rgba(20,18,16,.15) 40%,var(--bg));z-index:1}
+#hero>*:not(.bg):not(canvas){position:relative;z-index:2}
+#ember{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.live{display:inline-flex;gap:.6rem;align-items:center;font-size:.9rem;border:1px solid var(--line);padding:.4rem 1rem;border-radius:99px;width:fit-content;margin-bottom:1.5rem;background:rgba(20,18,16,.5)}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--ember);animation:glow 1.6s infinite}
+#hero h1{font-size:clamp(3rem,10.5vw,9rem);max-width:12ch}
+#hero h1 span{display:inline-block;overflow:hidden;vertical-align:top}
+#hero h1 b{display:inline-block;font-weight:800}
+.hand{width:min(520px,80vw);margin:.5rem 0 0;display:block}
+.hand text{font:500 64px "Noto Nastaliq Urdu",serif;fill:none;stroke:var(--gold);stroke-width:1.2;stroke-dasharray:1400;stroke-dashoffset:1400}
+.cta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+/* marquee */
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:1.1rem 0;background:#100e0c;white-space:nowrap}
+.mq div{display:inline-flex;gap:2rem;font:800 clamp(1.4rem,3.4vw,2.4rem) Fraunces,serif;color:var(--gold);will-change:transform}
+.mq em{font-style:normal;color:var(--ember)}
+/* dishes */
+#dishes{padding:0}
+.pin{height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.pin h2{padding:0 clamp(1.2rem,5vw,4rem);margin-bottom:2rem}
+.track{display:flex;gap:1.6rem;padding:0 clamp(1.2rem,5vw,4rem);width:max-content}
+.card{width:min(78vw,340px);flex:none;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;position:relative;transform-style:preserve-3d;transition:transform .15s}
+.card .ph{height:230px;position:relative;display:grid;place-items:center;overflow:hidden}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .wm{font-size:5.5rem;color:rgba(247,240,227,.16);position:relative}
+.price{position:absolute;top:14px;right:14px;background:var(--gold);color:#141210;font-weight:800;padding:.25rem .8rem;border-radius:99px;font-size:.9rem;z-index:2}
+.card .in{padding:1.2rem 1.4rem 1.5rem}
+.card h3{font-size:1.5rem}
+.card p{opacity:.7;font-size:.92rem;margin:.4rem 0 .8rem}
+.chili{display:flex;gap:4px}.chili svg{width:18px;height:18px}
+@media(max-width:767px){.pin{height:auto;padding:4rem 0}.track{overflow-x:auto;width:auto;scroll-snap-type:x mandatory;padding-bottom:1rem}.card{scroll-snap-align:center}}
+/* about */
+#about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+@media(max-width:800px){#about{grid-template-columns:1fr}}
+.img{height:min(70vh,560px);border-radius:240px 240px 24px 24px;overflow:hidden;border:1px solid var(--line);position:relative}
+.img div{position:absolute;inset:-12% 0;background:radial-gradient(ellipse at 50% 85%,var(--ember),transparent 60%),radial-gradient(circle at 50% 30%,#3a2a1c,#14100d)}
+.img img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover}
+.ln{display:block;overflow:hidden}.ln span{display:block}
+.stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2.2rem}
+.stats b{display:block;font:800 clamp(2.2rem,5vw,3.4rem) Fraunces,serif;color:var(--gold)}
+.stats small{opacity:.7}
+/* deals */
+#deals{text-align:center;overflow:hidden}
+.cf{height:420px;perspective:1100px;position:relative;touch-action:pan-y;cursor:grab;user-select:none}
+.deal{position:absolute;left:50%;top:0;width:min(78vw,320px);height:400px;margin-left:calc(min(78vw,320px)/-2);border-radius:24px;padding:2rem 1.6rem;border:1px solid var(--line);background:linear-gradient(160deg,#241d17,#171310);transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .7s;text-align:left;overflow:hidden}
+.deal .big{font:800 3rem Fraunces,serif;color:var(--gold);margin:1rem 0}
+.deal ul{list-style:none;opacity:.85}.deal li{padding:.35rem 0;border-bottom:1px dashed rgba(247,240,227,.15)}
+.ribbon{position:absolute;top:22px;right:-44px;width:170px;text-align:center;transform:rotate(40deg);background:var(--teal);color:var(--cream);font-weight:800;font-size:.8rem;padding:.25rem 0}
+.dots{display:flex;gap:.6rem;justify-content:center;margin-top:1rem}.dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(247,240,227,.3);cursor:pointer}.dots .on{background:var(--ember)}
+/* reviews */
+#reviews{text-align:center}
+.rv{max-width:720px;margin:0 auto;position:relative;min-height:300px}
+.rc{position:absolute;inset:0;opacity:0;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:2rem}
+.rc.on{opacity:1;pointer-events:auto}
+.rc q{display:block;font:500 clamp(1.15rem,2.6vw,1.5rem) Fraunces,serif;margin:1rem 0;quotes:none}
+.av{width:56px;height:56px;border-radius:50%;margin:0 auto;display:grid;place-items:center;font:800 1.3rem Fraunces;background:var(--teal)}
+.stars{color:var(--gold);letter-spacing:3px}
+.g{display:inline-block;font-size:.8rem;opacity:.75;margin-top:.4rem}
+/* find */
+#find{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:800px){#find{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(1.4rem,4vw,2.6rem)}
+.status{display:inline-flex;align-items:center;gap:.6rem;margin:.5rem 0 1.2rem;font-weight:600}
+.status i{width:10px;height:10px;border-radius:50%;background:#777}
+.status.open i{background:#3ddc84;animation:glow 1.8s infinite}
+select,input,textarea{width:100%;background:none;border:0;color:var(--cream);font:inherit;padding:.7rem 0;outline:none}
+select option{background:#1d1a17}
+.f{position:relative;margin-bottom:1rem;border-bottom:1px solid rgba(247,240,227,.25)}
+.f::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--ember);transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.f:focus-within::after{transform:scaleX(1)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+::-webkit-calendar-picker-indicator{filter:invert(1)}
+/* footer */
+footer{padding:5rem clamp(1.2rem,5vw,4rem) 2rem;border-top:1px solid var(--line);overflow:hidden}
+.giant{font:800 clamp(3.5rem,17vw,16rem) Fraunces,serif;line-height:.9;color:transparent;-webkit-text-stroke:1.5px var(--gold);white-space:nowrap;margin-bottom:2.5rem}
+.fr{display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;align-items:center}
+.soc{display:flex;gap:.8rem}
+.soc a{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;transition:background .3s,color .3s}
+.soc a:hover{background:var(--gold);color:#141210}
+.nl{display:flex;border-bottom:1px solid var(--gold);min-width:min(100%,320px)}
+.nl button{background:none;border:0;color:var(--gold);font:600 1rem Manrope;cursor:pointer}
+.tiny{margin-top:2.5rem;opacity:.6;font-size:.85rem}
+/* misc */
+#cur{position:fixed;top:0;left:0;width:12px;height:12px;border-radius:50%;background:var(--ember);z-index:150;pointer-events:none;display:none;place-items:center;font:500 1rem "Noto Nastaliq Urdu";color:#fff;overflow:hidden;transition:width .3s,height .3s,margin .3s}
+#cur.big{width:84px;height:84px;margin:-36px 0 0 -36px}
+@media(hover:hover) and (pointer:fine){#cur{display:grid}body.has-cur,body.has-cur a,body.has-cur button{cursor:none}}
+#wa{position:fixed;right:18px;bottom:18px;z-index:110;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45);opacity:0;transform:translateY(120px)}
+#wa svg{width:30px;height:30px;fill:#fff}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="has-cur">
+<div id="bar"></div><div id="cur"></div>
+
+<div id="pre" aria-hidden="true">
+  <div class="door l"></div><div class="door r"></div>
+  <i class="smoke" style="left:30%"></i><i class="smoke" style="left:48%"></i><i class="smoke" style="left:62%"></i>
+  <svg viewBox="0 0 240 150"><text x="120" y="115" text-anchor="middle">RT</text></svg>
+</div>
+
+<nav id="nav">
+  <a href="#hero" class="logo">RT</a>
+  <ul><li><a href="#dishes">Menu</a></li><li><a href="#about">Our story</a></li><li><a href="#deals">Deals</a></li><li><a href="#find">Find us</a></li></ul>
+  <a class="btn gold" data-wa href="#">Order now</a>
+</nav>
+
+<main>
+<section id="hero">
+  <div class="bg"></div><canvas id="ember"></canvas>
+  <div class="live"><i></i>Fresh from the tandoor right now</div>
+  <h1 id="h1">Daawat Ka Asli Andaaz</h1>
+  <svg class="hand" viewBox="0 0 520 120" aria-hidden="true"><text class="ur" x="260" y="80" text-anchor="middle" direction="rtl">اصلی دیسی ذائقہ</text></svg>
+  <div class="cta"><a class="btn" href="#dishes">View menu</a><a class="btn ember" data-wa href="#">Order on WhatsApp</a></div>
+</section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="dishes">
+  <div class="pin" id="pin">
+    <h2>Signature dishes</h2>
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="img" id="aimg"><div></div></div>
+  <div>
+    <h2>Cooked the way home does it</h2>
+    <div id="story"></div>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<section id="deals">
+  <h2>Summer deals</h2>
+  <div class="cf" id="cf"></div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section id="reviews">
+  <h2>Customer love</h2>
+  <div class="rv" id="rv"></div>
+</section>
+
+<section id="find">
+  <div class="panel">
+    <h2 style="font-size:clamp(2rem,4.5vw,3.2rem)">Find us</h2>
+    <div class="status" id="status"><i></i><span></span></div>
+    <p id="addr"></p>
+    <p style="margin:.6rem 0 1.4rem"><a id="tel" href="#"></a></p>
+    <div class="f"><select id="loc" aria-label="Pickup location"></select></div>
+    <p style="opacity:.65;font-size:.9rem" id="hours"></p>
+  </div>
+  <form class="panel" id="book">
+    <h2 style="font-size:clamp(2rem,4.5vw,3.2rem)">Book a table</h2>
+    <div class="f"><input name="n" placeholder="Your name" required aria-label="Name"></div>
+    <div class="row"><div class="f"><input name="d" type="date" required aria-label="Date"></div><div class="f"><input name="t" type="time" required aria-label="Time"></div></div>
+    <div class="f"><input name="g" type="number" min="1" max="30" placeholder="Number of guests" required aria-label="Guests"></div>
+    <button class="btn ember" type="submit">Book on WhatsApp</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="giant" aria-hidden="true">ROYAL TAJ</div>
+  <div class="fr">
+    <div class="soc">
+      <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6c0-1 .3-1.5 1.6-1.5H17V1h-2.6C11 1 10 3 10 5.500V8H7.500v3.500H10V23h4V11.500h3l.5-3.500z"/></svg></a>
+      <a href="#" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 2h-3v13a3 3 0 1 1-3-3v-3a6 6 0 1 0 6 6V9a7 7 0 0 0 4 1V7a4 4 0 0 1-4-5z"/></svg></a>
+    </div>
+    <form class="nl" onsubmit="event.preventDefault();this.querySelector('input').value='';this.querySelector('button').textContent='Subscribed'"><input type="email" placeholder="Email for new deals" required aria-label="Email"><button>Subscribe</button></form>
+  </div>
+  <p class="tiny">Crafted with desi love. © <span id="yr"></span> Royal Taj Karachi</p>
+</footer>
+
+<a id="wa" data-wa href="#" aria-label="Order on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.200-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600c-.2.200-.3.400-.1.700.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.7-.1l.9-1.100c.2-.3.400-.2.700-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg></a>
+
+<!-- ===== EDIT ALL RESTAURANT DETAILS HERE ===== -->
+<script>
+const DATA={
+  name:"Royal Taj Karachi",
+  whatsapp:"923111155825",           // country code + number, no + or spaces
+  phone:"03-111-155-825",
+  address:"Royal Taj Karachi, Karachi, Pakistan",   // replace with the full street address
+  hours:{open:12,close:1},            // 24h clock, Karachi time (close 1 = 1 AM next day)
+  locations:["Royal Taj Karachi"],
+  story:["For over twenty-five years our tandoor has never gone cold.","Every karahi starts on a wood fire, every naan is slapped on the wall by hand,","and every biryani is sealed and steamed (dum) the old way.","Come hungry. Bring the whole family."],
+  stats:[{n:25,s:"+",l:"Years of Daawat"},{n:50,s:"k+",l:"Happy customers"},{n:100,s:"+",l:"Desi dishes"}],
+  marquee:["BBQ","KARAHI","BIRYANI","NIHARI","HALEEM","KULFI"],
+  // img: optional photo URL. Leave "" to use the colour placeholder.
+  dishes:[
+    {n:"Chicken Tikka Leg",u:"تکہ",p:690,s:3,img:"",c:"#7a2b10",d:"Charcoal-grilled, marinated overnight."},
+    {n:"Seekh Kebab",u:"سیخ",p:850,s:2,img:"",c:"#5a3a12",d:"Hand-minced beef, green chilli, coal-fired."},
+    {n:"Chicken Karahi",u:"کڑاہی",p:1890,s:3,img:"",c:"#8a2a14",d:"Tomato, ginger, black pepper, finished tableside."},
+    {n:"Biryani",u:"بریانی",p:550,s:2,img:"",c:"#6b5410",d:"Long-grain rice, dum-steamed with whole spices."},
+    {n:"Malai Boti",u:"ملائی",p:790,s:1,img:"",c:"#4a3a28",d:"Cream-marinated chicken, soft and smoky."},
+    {n:"Kheer",u:"کھیر",p:290,s:0,img:"",c:"#0b5e54",d:"Slow-cooked rice pudding with pistachio."}
+  ],
+  deals:[
+    {t:"Deal 1",p:499,items:["1 Chicken Tikka piece","Fresh naan","Raita","Soft drink"]},
+    {t:"Deal 2",p:1399,items:["4 Seekh kebabs","Half Chicken Karahi","2 Naan","1.5L drink"]},
+    {t:"Deal 3",p:2499,items:["Full Chicken Karahi","Biryani for two","Malai Boti","4 Naan","Kheer"]}
+  ],
+  reviews:[
+    {n:"Ayesha R.",t:"The karahi tastes like my nani's kitchen. Naan arrived hot and puffy.",r:5},
+    {n:"Hamza S.",t:"Best seekh kebab in the city. We order every Friday.",r:5},
+    {n:"Sana M.",t:"Booked a table for 12 and everything was ready on time.",r:5}
+  ]
+};
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const wa=(m)=>`https://wa.me/${DATA.whatsapp}?text=${encodeURIComponent(m||"Assalam o Alaikum, I would like to place an order.")}`;
+$$('[data-wa]').forEach(a=>{a.href=wa();a.target="_blank";a.rel="noopener"});
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---- build content from DATA ---- */
+const chili=n=>[0,1,2].map(i=>`<svg viewBox="0 0 24 24" fill="${i<n?'#E85D26':'none'}" stroke="${i<n?'#E85D26':'#777'}" stroke-width="1.6"><path d="M18 3c-1 2-3 3-3 3C9 6 4 11 3 21c8-1 14-6 14-12 0 0 3-1 4-3z"/></svg>`).join('');
+$('#track').innerHTML=DATA.dishes.map(d=>`<article class="card" data-view>
+  <div class="ph" style="background:linear-gradient(150deg,${d.c},#141210)">${d.img?`<img loading="lazy" src="${d.img}" alt="${d.n}">`:''}<span class="wm ur" aria-hidden="true">${d.u}</span><span class="price">Rs. ${d.p.toLocaleString()}</span></div>
+  <div class="in"><h3>${d.n}</h3><p>${d.d}</p><div class="chili" aria-label="Spice level ${d.s} of 3">${chili(d.s)}</div></div></article>`).join('');
+$('#story').innerHTML=DATA.story.map(l=>`<span class="ln"><span>${l}</span></span>`).join('');
+$('#stats').innerHTML=DATA.stats.map(s=>`<div><b><span data-n="${s.n}">0</span>${s.s}</b><small>${s.l}</small></div>`).join('');
+const mqItems=[...DATA.marquee,...DATA.marquee].map(w=>`<span>${w}</span><em>&#10022;</em>`).join('');
+$('#mq').innerHTML=mqItems+mqItems;
+$('#cf').innerHTML=DATA.deals.map(d=>`<div class="deal"><span class="ribbon">Save 20%</span><h3>${d.t}</h3><div class="big">Rs. ${d.p.toLocaleString()}</div><ul>${d.items.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn gold" style="margin-top:1.4rem" data-wa target="_blank" href="${wa('I would like '+d.t+' (Rs. '+d.p+')')}">Order this deal</a></div>`).join('');
+$('#dots').innerHTML=DATA.deals.map((_,i)=>`<button aria-label="Show ${DATA.deals[i].t}"></button>`).join('');
+$('#rv').innerHTML=DATA.reviews.map(r=>`<div class="rc"><div class="av">${r.n[0]}</div><div class="stars" aria-label="${r.r} stars">${'&#9733;'.repeat(r.r)}</div><q>${r.t}</q><strong>${r.n}</strong><br><span class="g">Google review</span></div>`).join('');
+$('#addr').textContent=DATA.address;
+$('#tel').textContent=DATA.phone;$('#tel').href='tel:'+DATA.phone.replace(/-/g,'');
+$('#loc').innerHTML=DATA.locations.map(l=>`<option>${l}</option>`).join('');
+const pad=h=>((h+11)%12+1)+(h<12||h==24?' AM':' PM');
+$('#hours').textContent=`Open daily, ${pad(DATA.hours.open)} to ${pad(DATA.hours.close)}`;
+$('#book').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+  open(wa(`Table booking at ${$('#loc').value}: ${f.get('n')}, ${f.get('g')} guests, ${f.get('d')} at ${f.get('t')}.`),'_blank')};
+
+/* ---- open / closed (Karachi time) ---- */
+function status(){const h=+new Intl.DateTimeFormat('en-GB',{hour:'numeric',hour12:false,timeZone:'Asia/Karachi'}).format(new Date())%24;
+  const {open:o,close:c}=DATA.hours;const isOpen=o<c?(h>=o&&h<c):(h>=o||h<c);
+  $('#status').className='status'+(isOpen?' open':'');$('#status span').textContent=isOpen?'Open now':'Closed. Opens at '+pad(o);}
+status();setInterval(status,60000);
+
+/* ---- coverflow ---- */
+let cur=0,timer;const decks=$$('.deal'),dots=$$('#dots button');
+function place(){const n=decks.length;decks.forEach((el,i)=>{let o=((i-cur+n+Math.floor(n/2))%n)-Math.floor(n/2);
+  el.style.transform=`translateX(${o*62}%) translateZ(${-Math.abs(o)*160}px) rotateY(${-o*38}deg)`;
+  el.style.opacity=Math.abs(o)>1?0:1-Math.abs(o)*.35;el.style.zIndex=10-Math.abs(o)});
+  dots.forEach((d,i)=>d.classList.toggle('on',i===cur))}
+function go(i){cur=(i+decks.length)%decks.length;place()}
+function auto(){clearInterval(timer);if(!reduce)timer=setInterval(()=>go(cur+1),4200)}
+dots.forEach((d,i)=>d.onclick=()=>{go(i);auto()});
+let sx=null;const cf=$('#cf');
+cf.addEventListener('pointerdown',e=>{sx=e.clientX;clearInterval(timer)});
+addEventListener('pointerup',e=>{if(sx!==null){const dx=e.clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null;auto()}});
+place();auto();
+
+/* ---- reviews ---- */
+const rcs=$$('.rc');let ri=0;rcs[0].classList.add('on');
+setInterval(()=>{const a=rcs[ri];ri=(ri+1)%rcs.length;const b=rcs[ri];
+  if(reduce){a.classList.remove('on');b.classList.add('on');return}
+  gsap.to(a,{opacity:0,y:-20,duration:.5,onComplete:()=>{a.classList.remove('on');gsap.set(a,{y:0})}});
+  b.classList.add('on');gsap.fromTo(b,{opacity:0,y:20},{opacity:1,y:0,duration:.6,delay:.4})},5000);
+
+/* ---- embers ---- */
+(function(){if(reduce||!fine&&innerWidth<600)return;const c=$('#ember'),x=c.getContext('2d');let w,h,P=[];
+  const rs=()=>{w=c.width=c.offsetWidth;h=c.height=c.offsetHeight};rs();addEventListener('resize',rs);
+  const mk=()=>({x:Math.random()*w,y:h+10,r:Math.random()*2+.6,v:Math.random()*.9+.4,d:Math.random()*2-1,a:Math.random()*.7+.3});
+  for(let i=0;i<(fine?60:20);i++){const p=mk();p.y=Math.random()*h;P.push(p)}
+  (function f(){x.clearRect(0,0,w,h);P.forEach((p,i)=>{p.y-=p.v;p.x+=Math.sin(p.y/40)*.4+p.d*.2;p.a-=.002;
+    if(p.y<-10||p.a<=0)P[i]=mk();x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(${232+Math.random()*20|0},${93+Math.random()*80|0},38,${p.a})`;x.shadowColor='#E85D26';x.shadowBlur=8;x.fill()});requestAnimationFrame(f)})()})();
+
+/* ---- tilt + cursor ---- */
+if(fine){const cu=$('#cur');
+  addEventListener('pointermove',e=>{cu.style.transform=`translate(${e.clientX-6}px,${e.clientY-6}px)`});
+  $$('[data-view]').forEach(c=>{
+    c.addEventListener('mouseenter',()=>{cu.classList.add('big');cu.textContent='دیکھیں'});
+    c.addEventListener('mouseleave',()=>{cu.classList.remove('big');cu.textContent='';c.style.transform=''});
+    if(!reduce)c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+      c.style.transform=`perspective(700px) rotateY(${px*14}deg) rotateX(${-py*14}deg) scale(1.03)`})});
+}else $('#cur').remove();
+
+/* ---- smooth scroll + GSAP ---- */
+gsap.registerPlugin(ScrollTrigger);
+let lenis;
+if(!reduce&&window.Lenis){lenis=new Lenis({lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=a.getAttribute('href');if(t.length>1&&$(t)){e.preventDefault();lenis.scrollTo(t)}}))}
+
+addEventListener('scroll',()=>{$('#nav').classList.toggle('s',scrollY>40);
+  $('#bar').style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`},{passive:true});
+
+// split headline into words
+const h1=$('#h1');h1.innerHTML=h1.textContent.split(' ').map(w=>`<span><b>${w}</b></span>`).join(' ');
+
+function intro(){
+  document.body.style.overflow='';
+  const tl=gsap.timeline();
+  tl.from('#h1 b',{yPercent:110,rotate:4,duration:1,stagger:.12,ease:'power4.out'})
+    .from('.live',{opacity:0,y:14,duration:.6},'<')
+    .to('.hand text',{strokeDashoffset:0,duration:2.4,ease:'power1.inOut'},'-=.5')
+    .from('.cta .btn',{opacity:0,y:20,stagger:.12,duration:.6},'-=1.6')
+    .to('#wa',{opacity:1,y:0,duration:1,ease:'bounce.out'},'-=.2')
+    .from('nav',{opacity:0,y:-20,duration:.6},0.2);
+}
+
+if(reduce){$('#pre').remove();$$('.hand text').forEach(t=>t.style.strokeDashoffset=0);gsap.set('#wa',{opacity:1,y:0});$$('[data-n]').forEach(e=>e.textContent=e.dataset.n)}
+else{
+  document.body.style.overflow='hidden';
+  const p=gsap.timeline({onComplete:()=>{$('#pre').remove();intro();init()}});
+  p.to('.smoke',{opacity:1,y:-160,scale:2.4,duration:1.8,stagger:.25,ease:'power1.out'},0)
+   .to('.smoke',{opacity:0,duration:.8,stagger:.25},.9)
+   .to('#pre text',{strokeDashoffset:0,duration:1.6,ease:'power2.inOut'},0)
+   .to('#pre text',{fill:'#D4A03C',duration:.5},'>')
+   .to('#pre .l',{xPercent:-102,duration:1.1,ease:'power3.inOut'},'+=.2')
+   .to('#pre .r',{xPercent:102,duration:1.1,ease:'power3.inOut'},'<')
+   .to('#pre svg',{opacity:0,scale:1.3,duration:.5},'<');
+}
+
+function init(){
+  const mm=gsap.matchMedia();
+  mm.add('(min-width:768px)',()=>{
+    const tr=$('#track');
+    gsap.to(tr,{x:()=>-(tr.scrollWidth-innerWidth+80),ease:'none',scrollTrigger:{trigger:'#pin',start:'top top',end:()=>'+='+(tr.scrollWidth-innerWidth),pin:true,scrub:1,invalidateOnRefresh:true}});
+  });
+  gsap.from('.card',{opacity:0,y:60,duration:.9,stagger:.1,scrollTrigger:{trigger:'#dishes',start:'top 70%'}});
+  gsap.to('#aimg div',{yPercent:12,ease:'none',scrollTrigger:{trigger:'#aimg',scrub:true}});
+  gsap.from('.ln span',{yPercent:110,duration:.9,stagger:.18,ease:'power3.out',scrollTrigger:{trigger:'#story',start:'top 80%'}});
+  $$('[data-n]').forEach(el=>{const o={v:0};gsap.to(o,{v:+el.dataset.n,duration:2,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 90%',once:true},onUpdate:()=>el.textContent=Math.round(o.v)})});
+  gsap.from('.ribbon',{scale:0,duration:.6,ease:'back.out(2)',stagger:.2,scrollTrigger:{trigger:'#cf',start:'top 75%'}});
+  gsap.from('.giant',{yPercent:40,opacity:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'footer',start:'top 85%'}});
+  // marquee reacts to scroll direction
+  const m=$('#mq');let x=0,dir=-1,sp=1;const half=()=>m.scrollWidth/2;
+  ScrollTrigger.create({onUpdate:s=>{dir=s.direction===1?-1:1;sp=1+Math.min(Math.abs(s.getVelocity())/400,6)}});
+  gsap.ticker.add(()=>{sp+=(1-sp)*.05;x+=dir*sp*1.1;if(x<=-half())x=0;if(x>0)x=-half();gsap.set(m,{x})});
+}
+if(reduce)init();
+</script>
+</body>
+</html>
